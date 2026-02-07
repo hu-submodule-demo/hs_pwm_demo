@@ -1,0 +1,3 @@
+[submodule "hs_pwm"]
+	path = hs_pwm
+	url = https://github.com/hu-submodule/hs_pwm.git
